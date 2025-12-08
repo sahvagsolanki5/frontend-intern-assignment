@@ -19,14 +19,12 @@ It allows users to browse, search, filter, sort products, view product details i
  ![](Screenshot.png)
 
 ## Setup & Installation
-1. Clone this Repository
-git clone https://github.com/your-username/mini-product-dashboard.git
 
-2. Open the Project
+1. Open the Project
 
    •  You can directly open index.html in any modern browser.
 
-3. API Used
+2. API Used
 
    •  This project uses product data from: https://fakestoreapi.com/products
  
